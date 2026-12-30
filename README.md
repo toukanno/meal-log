@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結する食事ログアプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/meal-log/
+
+## ライセンス
+
+[MIT License](LICENSE)
